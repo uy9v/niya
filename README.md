@@ -1,25 +1,25 @@
 # Niya
 
-Un habillage de bureau pour Windows 10 et 11 : Dock, barre des menus, encoche, recherche, centre de contrôle et widgets en verre liquide, accordés à votre fond d'écran.
+A desktop shell for Windows 10 and 11: Dock, menu bar, notch, search, control center and liquid glass widgets that match your wallpaper.
 
-![Le bureau avec Niya](bureau.jpg)
+![The desktop with Niya](bureau.jpg)
 
-**[Télécharger Niya](../../releases/latest/download/Niya.zip)** (ZIP, environ 1 Mo, gratuit)
+**[Download Niya](../../releases/latest/download/Niya.zip)** (ZIP, about 1 MB, free). The interface is in French.
 
-## Installer
+## Install
 
-1. Clic droit sur le ZIP > **Extraire tout**, par exemple dans Documents. Niya ne s'ouvre pas depuis le ZIP.
-2. Ouvrez `Niya.exe`.
-3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Niya n'a pas de signature payante, d'où cet avertissement.
+1. Right-click the ZIP > **Extract All**, for example into Documents. Niya does not open from inside the ZIP.
+2. Open `Niya.exe`.
+3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. Niya has no paid signature, hence this warning.
 
-Rien n'est installé dans Windows : tout tient dans le dossier, réglages compris.
+Nothing is installed in Windows: everything, including your settings, stays in that folder.
 
-## Bon à savoir
+## Good to know
 
-- **Quitter :** le disque en haut à gauche > Quitter Niya. La barre des tâches de Windows revient aussitôt.
-- **Menu Démarrer de Windows :** `Ctrl+Échap`. La touche `Windows` ouvre les applications de Niya.
-- **Mises à jour :** Niya cherche ses nouvelles versions et les installe à son démarrage. Elle n'accepte que celles signées par son auteur. Tout se règle dans Réglages > Général.
-- **Ce que Niya regarde :** quelques zones de l'écran pour le verre, quatre touches pour ses raccourcis, et le son d'Apple Music et de Spotify pour le spectre. Rien n'est enregistré ni envoyé.
-- **Internet :** les mises à jour, et la météo, les paroles ou les calendriers si vous les activez.
-- **Windows 11 :** Niya a été écrite et essayée sous Windows 10. Si une chose cloche sous Windows 11, dites-le.
-- **Désinstaller :** coupez « Lancer Niya à l'ouverture de session » dans Réglages > Général, quittez Niya, puis supprimez son dossier et `%LOCALAPPDATA%\Niya`.
+- **Quit:** click the disc at the top left, then "Quitter Niya". The Windows taskbar comes back right away.
+- **Windows Start menu:** `Ctrl+Esc`. The `Windows` key opens Niya's own apps panel.
+- **Updates:** Niya looks for new versions and installs them the next time it starts. It only accepts versions signed by its author. You can turn this off in Réglages > Général.
+- **What Niya looks at:** a few areas of the screen for the glass effect, four keys for its shortcuts, and the sound of Apple Music and Spotify for the spectrum. None of it is saved or sent.
+- **Internet:** updates, plus weather, lyrics and calendars if you turn them on.
+- **Windows 11:** Niya was written and tested on Windows 10. If something looks wrong on Windows 11, please open an issue.
+- **Uninstall:** turn off "Lancer Niya à l'ouverture de session" in Réglages > Général, quit Niya, then delete its folder and `%LOCALAPPDATA%\Niya`.
