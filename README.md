@@ -4,7 +4,7 @@ A desktop shell for Windows 10 and 11: Dock, menu bar, notch, search, Alt+Tab, T
 
 ![The desktop with Niya](desktop.webp)
 
-**[Download Niya](../../releases/latest/download/Niya.zip)** (ZIP, about 1 MB, free). In English or French: Niya follows the language of Windows.
+**[Download Niya](../../releases/latest/download/Niya.zip)** (ZIP, about 1.4 MB, free). In English or French: Niya follows the language of Windows.
 
 ## In motion
 
@@ -24,6 +24,30 @@ A desktop shell for Windows 10 and 11: Dock, menu bar, notch, search, Alt+Tab, T
 
 ![The line of light, then the desktop arrives](welcome.gif)
 
+## New in 2.0
+
+- **Capture** (`Win+Shift+S`): an area, a window or the whole screen, then arrows, boxes, text, numbers and blur. Also video, GIF, text on screen and a color picker.
+- **Notifications in the notch**, with their history and "Do not disturb", which turns itself on in games and while you stream.
+- **Shelf:** drop files on the notch while you switch folders or apps.
+- **Workspaces:** one click reopens a set of apps, each in its place. **Overview** (`Win+Tab`): every window at a glance.
+- **Game mode:** as soon as a game takes the screen, Niya almost falls asleep and gives its memory back.
+- **Dock:** app groups, separators, and progress on the icons.
+- **Live wallpapers:** ten new ones, from a ray-traced black hole to one that takes the colors of the song you play, and presets to keep your favorites.
+- **Widgets:** stacks, five-day forecast, batteries, shortcuts.
+- **Music:** big lyrics on the whole screen, and a mini player you can put anywhere.
+- **Files:** color tags, batch rename, ZIP files that open like folders, folder sizes.
+- **And also:** pointer motion blur, timer and stopwatch, OBS scenes, pinned clipboard, smarter search, hot corners, automatic backups of your settings.
+
+Every one of these has its own switch in Settings > Features.
+
+| Overview | Capture |
+| :---: | :---: |
+| <img src="overview.webp" width="400" alt="The overview: four windows side by side, with their names"> | <img src="capture.webp" width="400" alt="A captured window with an arrow, a box, numbers and a blurred address"> |
+| **Shelf and notifications** | **New widgets** |
+| <img src="shelf.webp" width="400" alt="The shelf in the notch, with pictures, a folder and a video"><br><br><img src="notifications.webp" width="400" alt="Notifications in the notch, grouped by app"> | <img src="widgets.webp" width="400" alt="Forecast, batteries, shortcuts, and a stack showing the calendar"> |
+
+![Nine of the ten live wallpapers](wallpapers.webp)
+
 ## A closer look
 
 | Control center | Search and apps |
@@ -34,7 +58,7 @@ A desktop shell for Windows 10 and 11: Dock, menu bar, notch, search, Alt+Tab, T
 | **Files** | **Settings** |
 | <img src="files.webp" width="400" alt="The Files window"> | <img src="settings.webp" width="400" alt="The Appearance settings"> |
 
-The files, windows and figures in these pictures are made up. Wallpaper: [Awakening Sora - WALLHACK](https://steamcommunity.com/sharedfiles/filedetails/?id=3591326656), from the Wallpaper Engine Workshop. Song: *eternally* by outoftouch.
+The files, windows, messages and figures in these pictures are made up. Wallpaper: [Awakening Sora - WALLHACK](https://steamcommunity.com/sharedfiles/filedetails/?id=3591326656), from the Wallpaper Engine Workshop. Song: *eternally* by outoftouch.
 
 ## Install
 
@@ -49,9 +73,10 @@ Nothing is installed in Windows: everything, including your settings, stays in t
 - **Quit:** click the disc at the top left, then "Quit Niya". The Windows taskbar comes back right away.
 - **Windows Start menu:** `Ctrl+Esc`. The `Windows` key opens Niya's own apps panel.
 - **Alt+Tab, Task Manager, glass borders:** adjust them or turn them off in Settings > Windows. `Ctrl+Alt+Tab` always opens the Windows switcher, and it is the Windows one that answers in full-screen games.
+- **Win+Tab and Win+Shift+S** open Niya's overview and capture. To get the Windows ones back: Settings > Spaces and corners, and Settings > Capture.
 - **Updates:** Niya looks for new versions and installs them the next time it starts. It only accepts versions signed by its author. You can turn this off in Settings > General.
-- **What Niya looks at:** a few areas of the screen for the glass effect, a few keys for its shortcuts, the sound of Apple Music and Spotify for the spectrum, and the running programs while its Task Manager is open. None of it is saved or sent.
+- **What Niya looks at:** a few areas of the screen for the glass effect, a few keys for its shortcuts, the sound of Apple Music and Spotify for the spectrum, your notifications if you allow it in Windows, and the running programs while its Task Manager is open. None of it is saved or sent.
 - **Internet:** updates, plus weather, lyrics and calendars if you turn them on.
-- **Windows 11:** Niya was written and tested on Windows 10. If something looks wrong on Windows 11, please open an issue.
+- **Windows 11:** Niya was written and tested on Windows 10. If something looks wrong, on Windows 11 above all: Settings > About > Report a problem checks every part of Niya and writes a report with nothing personal in it. Please paste it into an issue.
 - **Language:** English or French, following Windows. To choose yourself: Settings > General > Language.
 - **Uninstall:** turn off "Launch Niya when you sign in" in Settings > General, quit Niya, then delete its folder and `%LOCALAPPDATA%\Niya`.
